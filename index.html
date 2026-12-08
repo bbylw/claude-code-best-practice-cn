@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Claude Code 最佳实践 — 中文指南</title>
-<meta name="description" content="Claude Code 最佳实践中文版 — 命令、子代理、技能、钩子、MCP 等核心概念的完整指南">
+<meta name="description" content="Claude Code 最佳实践中文版 — 命令、子 Agent、技能、钩子、MCP 等核心概念的完整指南">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ctext%20y%3D%27.9em%27%20font-size%3D%2790%27%3E%E2%8C%98%3C%2Ftext%3E%3C%2Fsvg%3E">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -210,11 +210,11 @@ tailwind.config = {
       <div class="flex items-start gap-3 mb-3">
         <div class="icon-box bg-orange-500/10 text-glow-orange">🤖</div>
         <div>
-          <h3 class="font-display font-semibold text-white text-base">子代理 Sub-Agents</h3>
+          <h3 class="font-display font-semibold text-white text-base">子 Agent Sub-Agents</h3>
           <p class="text-[13px] text-gray-600 font-mono mt-0.5">.claude/agents/&lt;name&gt;.md</p>
         </div>
       </div>
-      <p class="text-[15px] text-gray-400 leading-relaxed">拥有独立名称、颜色、工具、权限和模型的自定义代理</p>
+      <p class="text-[15px] text-gray-400 leading-relaxed">拥有独立名称、颜色、工具、权限和模型的自定义 Agent</p>
       <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span><span class="tag tag-impl">已实现</span></div>
     </a>
 
@@ -238,7 +238,7 @@ tailwind.config = {
           <p class="text-[13px] text-gray-600 font-mono mt-0.5">.claude/hooks/</p>
         </div>
       </div>
-      <p class="text-[15px] text-gray-400 leading-relaxed">在特定事件上于代理循环外运行的确定性脚本</p>
+      <p class="text-[15px] text-gray-400 leading-relaxed">在特定事件上于 Agent 循环外运行的确定性脚本</p>
       <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span><span class="tag tag-impl">已实现</span></div>
     </a>
 
@@ -262,7 +262,7 @@ tailwind.config = {
           <p class="text-[13px] text-gray-600 mt-0.5">可分发包</p>
         </div>
       </div>
-      <p class="text-[15px] text-gray-400 leading-relaxed">技能、子代理、钩子和 MCP 服务器的捆绑包，可分发至市场</p>
+      <p class="text-[15px] text-gray-400 leading-relaxed">技能、子 Agent、钩子和 MCP 服务器的捆绑包，可分发至市场</p>
       <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span><span class="tag tag-impl">已实现</span></div>
     </a>
 
@@ -310,7 +310,7 @@ tailwind.config = {
           <p class="text-[13px] text-gray-600 font-mono mt-0.5">.claude/commands/weather-orchestrator.md</p>
         </div>
       </div>
-      <p class="text-[15px] text-gray-400 leading-relaxed">把命令、代理与技能串联成端到端流程</p>
+      <p class="text-[15px] text-gray-400 leading-relaxed">把命令、Agent 与技能串联成端到端流程</p>
       <div class="mt-3.5 flex gap-2"><span class="tag tag-orch">编排工作流</span></div>
     </a>
 
@@ -371,8 +371,8 @@ tailwind.config = {
   <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
     <a href="https://code.claude.com/docs/en/agent-teams" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
-      <h4 class="font-display font-semibold text-white text-base mt-1">代理团队</h4>
-      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多个代理并行工作<br>共享任务协调</p>
+      <h4 class="font-display font-semibold text-white text-base mt-1">Agent 团队</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多个 Agent 并行工作<br>共享任务协调</p>
     </a>
     <a href="https://code.claude.com/docs/en/permission-modes#eliminate-permission-prompts-with-auto-mode" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
@@ -382,7 +382,7 @@ tailwind.config = {
     <a href="https://code.claude.com/docs/en/code-review" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
       <h4 class="font-display font-semibold text-white text-base mt-1">代码审查</h4>
-      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多代理 PR 分析<br>合并前发现问题</p>
+      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多 Agent PR 分析<br>合并前发现问题</p>
     </a>
     <a href="https://code.claude.com/docs/en/ultrareview" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
@@ -406,13 +406,13 @@ tailwind.config = {
     </a>
     <a href="https://code.claude.com/docs/en/agent-view" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
-      <h4 class="font-display font-semibold text-white text-base mt-1">代理视图</h4>
-      <p class="text-[13px] text-gray-500 mt-1.5">claude agents<br>管理后台代理</p>
+      <h4 class="font-display font-semibold text-white text-base mt-1">Agent 视图</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">claude agents<br>管理后台 Agent</p>
     </a>
     <a href="https://code.claude.com/docs/en/cross-session-messaging" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
       <h4 class="font-display font-semibold text-white text-base mt-1">跨会话消息</h4>
-      <p class="text-[13px] text-gray-500 mt-1.5">SendMessage<br>代理之间协作</p>
+      <p class="text-[13px] text-gray-500 mt-1.5">SendMessage<br>Agent 之间协作</p>
     </a>
     <a href="https://code.claude.com/docs/en/voice-dictation" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
@@ -459,7 +459,7 @@ tailwind.config = {
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/agents/weather-agent.md" target="_blank" rel="noopener" class="glow-border rounded-xl p-5 card-hover block bg-white/[0.02] text-center">
       <div class="icon-box bg-orange-500/10 text-glow-orange mx-auto mb-3">🤖</div>
-      <h4 class="font-display font-semibold text-white text-base">代理 Agent</h4>
+      <h4 class="font-display font-semibold text-white text-base">Agent</h4>
       <p class="text-[13px] text-gray-500 mt-1">预加载技能获取数据</p>
       <code class="text-glow-orange/70 text-xs mt-2 block">weather-agent</code>
     </a>
@@ -574,10 +574,10 @@ tailwind.config = {
         <li class="tip-bullet">上下文腐化大约在 <strong class="text-gray-200">300-400k token</strong> 时开始；呆滞区约在 <strong class="text-gray-200">40%</strong>，新手保持 40% 以下，老手激进保持在 30% 以下</li>
         <li class="tip-bullet"><strong class="text-gray-200">回退 &gt; 纠正</strong> — 双击 Esc 或 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/rewind</code> 回到失败之前，带着经验重新提示</li>
         <li class="tip-bullet">带提示的 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/compact</code>（如“聚焦认证重构，丢弃测试调试”）优于自动压缩</li>
-        <li class="tip-bullet">用<strong class="text-gray-200">子代理管理上下文</strong> — 20 次文件读取和 12 次 grep 留在子上下文，只返回最终报告</li>
+        <li class="tip-bullet">用<strong class="text-gray-200">子 Agent 管理上下文</strong> — 20 次文件读取和 12 次 grep 留在子上下文，只返回最终报告</li>
         <li class="tip-bullet">新任务 = 新会话；任务中途用 /compact，高风险下一步用 /clear + 简要说明</li>
         <li class="tip-bullet">始终以<a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">计划模式</a>开始</li>
-        <li class="tip-bullet">用<a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">命令</a>定义工作流，并创建<strong class="text-gray-200">功能特定</strong>的子代理搭配技能（渐进式披露）</li>
+        <li class="tip-bullet">用<a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">命令</a>定义工作流，并创建<strong class="text-gray-200">功能特定</strong>的子 Agent 搭配技能（渐进式披露）</li>
         <li class="tip-bullet">用 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/model</code> 选择模型，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/context</code> 查看用量，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/usage</code> 检查限额，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/config</code> 配置设置</li>
         <li class="tip-bullet">在提示词中使用 <code class="text-glow-orange/80 text-sm bg-orange-500/5 px-1 py-0.5 rounded">ultrathink</code> 关键词以获得高强度推理</li>
       </ul>
@@ -668,7 +668,7 @@ tailwind.config = {
       <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/03</span>
     </a>
     <a href="https://x.com/trq212/status/2027463795355095314" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">像代理一样看世界 — 构建 Claude Code 的经验（Thariq）</span>
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">像 Agent 一样看世界 — 构建 Claude Code 的经验（Thariq）</span>
       <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-12-tips-12-feb-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
@@ -834,13 +834,13 @@ tailwind.config = {
 
     <div class="glow-border rounded-2xl p-6 bg-white/[0.02]">
       <h3 class="font-display font-semibold text-glow-orange text-base mb-5 flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-glow-orange/60"></span> 代理、技能与工作流
+        <span class="w-2 h-2 rounded-full bg-glow-orange/60"></span> Agent、技能与工作流
       </h3>
       <ol class="space-y-3.5 text-[15px] text-gray-400 list-decimal list-inside leading-relaxed">
-        <li>什么时候用命令 vs 代理 vs 技能 — 什么时候原生 Claude Code 就够了？</li>
-        <li>随着模型改进，应该多久更新一次代理、命令和工作流？</li>
-        <li>给子代理详细人设能提升质量吗？"完美的"研究/QA 子代理提示词长什么样？</li>
-        <li>应该依赖内置计划模式，还是自建规划命令/代理来强制执行团队工作流？</li>
+        <li>什么时候用命令 vs Agent vs 技能 — 什么时候原生 Claude Code 就够了？</li>
+        <li>随着模型改进，应该多久更新一次 Agent、命令和工作流？</li>
+        <li>给子 Agent 详细人设能提升质量吗？"完美的"研究/QA 子 Agent 提示词长什么样？</li>
+        <li>应该依赖内置计划模式，还是自建规划命令或 Agent 来强制执行团队工作流？</li>
         <li>个人技能与社区技能冲突时如何共存，谁优先？</li>
         <li>能否把现有代码库转成规格，删掉代码后由 AI 仅凭规格重新生成？</li>
       </ol>
@@ -875,15 +875,15 @@ tailwind.config = {
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-global-vs-project-settings.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
       <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">全局 vs 项目设置</h4>
-      <p class="text-sm text-gray-600 leading-relaxed">哪些功能仅限全局 vs 双作用域，包括任务和代理团队</p>
+      <p class="text-sm text-gray-600 leading-relaxed">哪些功能仅限全局 vs 双作用域，包括任务和 Agent 团队</p>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-skills-for-larger-mono-repos.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
       <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">单体仓库中的技能发现</h4>
       <p class="text-sm text-gray-600 leading-relaxed">大型单体仓库项目中技能的发现和加载方式</p>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-agent-memory.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
-      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">代理记忆前置元数据</h4>
-      <p class="text-sm text-gray-600 leading-relaxed">子代理的持久记忆作用域 — 让代理跨会话学习</p>
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">Agent 记忆前置元数据</h4>
+      <p class="text-sm text-gray-600 leading-relaxed">子 Agent 的持久记忆作用域 — 让 Agent 跨会话学习</p>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-advanced-tool-use.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
       <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">高级工具使用模式</h4>
@@ -894,7 +894,7 @@ tailwind.config = {
       <p class="text-sm text-gray-600 leading-relaxed">用量命令、速率限制和按用量付费溢出计费</p>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-agent-command-skill.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
-      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">代理 vs 命令 vs 技能</h4>
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">Agent vs 命令 vs 技能</h4>
       <p class="text-sm text-gray-600 leading-relaxed">三种原语的调用模式与适用场景</p>
     </a>
     <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/llm-day-to-day-degradation.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">

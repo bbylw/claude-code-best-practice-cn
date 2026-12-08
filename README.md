@@ -1,12 +1,12 @@
 # claude-code-best-practice
-从氛围编程到代理工程 —— 熟能生巧，让 Claude 更完美
+从氛围编程到 Agent 工程 —— 熟能生巧，让 Claude 更完美
 
 > 📌 原始仓库：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
 ![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2008%2C%202026%209%3A37%20AM%20PKT-white?style=flat&labelColor=555) <a href="https://github.com/shanraisshan/claude-code-best-practice/stargazers"><img src="https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white" alt="GitHub Stars"></a><br>
 
 [![Best Practice](!/tags/best-practice.svg)](best-practice/) [![Implemented](!/tags/implemented.svg)](implementation/) [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) [![Claude](!/tags/claude.svg)](https://code.claude.com/docs) [![Boris](!/tags/boris-cherny.svg)](#-tips-and-tricks) [![Community](!/tags/community.svg)](#-subscribe) ![Click on these badges below to see the actual sources](!/tags/click-badges.svg)<br>
-<img src="!/tags/a.svg" height="14"> = 代理 · <img src="!/tags/c.svg" height="14"> = 命令 · <img src="!/tags/s.svg" height="14"> = 技能
+<img src="!/tags/a.svg" height="14"> = Agent · <img src="!/tags/c.svg" height="14"> = 命令 · <img src="!/tags/s.svg" height="14"> = 技能
 
 <p align="center">
   <img src="!/claude-jumping.svg" alt="Claude Code mascot jumping" width="120" height="100"><br>
@@ -29,7 +29,7 @@
 
 | 功能 | 位置 | 描述 |
 |---------|----------|-------------|
-| <img src="!/tags/a.svg" height="14"> [**子代理（Subagents）**](https://code.claude.com/docs/en/sub-agents) | `.claude/agents/<name>.md` | [![Best Practice](!/tags/best-practice.svg)](best-practice/claude-subagents.md) [![Implemented](!/tags/implemented.svg)](implementation/claude-subagents-implementation.md) |
+| <img src="!/tags/a.svg" height="14"> [**子 Agent（Subagents）**](https://code.claude.com/docs/en/sub-agents) | `.claude/agents/<name>.md` | [![Best Practice](!/tags/best-practice.svg)](best-practice/claude-subagents.md) [![Implemented](!/tags/implemented.svg)](implementation/claude-subagents-implementation.md) |
 | <img src="!/tags/c.svg" height="14"> [**命令（Commands）**](https://code.claude.com/docs/en/commands) | `.claude/commands/<name>.md` | [![Best Practice](!/tags/best-practice.svg)](best-practice/claude-commands.md) [![Implemented](!/tags/implemented.svg)](implementation/claude-commands-implementation.md) |
 | <img src="!/tags/s.svg" height="14"> [**技能（Skills）**](https://code.claude.com/docs/en/skills) | `.claude/skills/<name>/SKILL.md` | [![Best Practice](!/tags/best-practice.svg)](best-practice/claude-skills.md) [![Implemented](!/tags/implemented.svg)](implementation/claude-skills-implementation.md) [Official Skills](https://github.com/anthropics/skills/tree/main/skills) · [Skills for Mono-repos](reports/claude-skills-for-larger-mono-repos.md) |
 | [**工作流（Workflows）**](https://code.claude.com/docs/en/common-workflows) | [`.claude/commands/weather-orchestrator.md`](.claude/commands/weather-orchestrator.md) | [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) |
@@ -74,8 +74,8 @@
 | [**远程控制（Remote Control）**](https://code.claude.com/docs/en/remote-control) | `/remote-control`, `/rc` | [![Best Practice](!/tags/best-practice.svg)](https://x.com/noahzweben/status/2032533699116355819) [Headless Mode](https://code.claude.com/docs/en/headless) |
 | [**深链接（Deep Links）**](https://code.claude.com/docs/en/deep-links) | `claude-cli://open?repo=…&q=…` |  |
 | [**动态工作流（Dynamic Workflows）**](https://code.claude.com/docs/en/workflows) | `/workflows`, `ultracode` 关键词, `/effort ultracode`, `.claude/workflows/` | [Deep Research](https://code.claude.com/docs/en/workflows#run-a-bundled-workflow) |
-| [**代理团队（Agent Teams）**](https://code.claude.com/docs/en/agent-teams) ![beta](!/tags/beta.svg) | 内置（环境变量） | [![Best Practice](!/tags/best-practice.svg)](https://x.com/bcherny/status/2019472394696683904) [![Implemented](!/tags/implemented.svg)](implementation/claude-agent-teams-implementation.md) |
-| [**代理视图（Agent View）**](https://code.claude.com/docs/en/agent-view) ![beta](!/tags/beta.svg) | `claude agents`, `--bg`, `/bg` |  |
+| [**Agent 团队（Agent Teams）**](https://code.claude.com/docs/en/agent-teams) ![beta](!/tags/beta.svg) | 内置（环境变量） | [![Best Practice](!/tags/best-practice.svg)](https://x.com/bcherny/status/2019472394696683904) [![Implemented](!/tags/implemented.svg)](implementation/claude-agent-teams-implementation.md) |
+| [**Agent 视图（Agent View）**](https://code.claude.com/docs/en/agent-view) ![beta](!/tags/beta.svg) | `claude agents`, `--bg`, `/bg` |  |
 | [**跨会话消息（Cross-Session Messaging）**](https://code.claude.com/docs/en/cross-session-messaging) | `SendMessage`, `ListAgents`, `/list-agents` |  |
 | [**定时任务（Scheduled Tasks）**](https://code.claude.com/docs/en/scheduled-tasks) | `/loop`, `/schedule`, cron 工具 | [![Best Practice](!/tags/best-practice.svg)](https://x.com/bcherny/status/2030193932404150413) [![Implemented](!/tags/implemented.svg)](implementation/claude-scheduled-tasks-implementation.md) [Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks) · [Announcement](https://x.com/noahzweben/status/2036129220959805859) |
 | [**例行任务（Routines）**](https://code.claude.com/docs/en/routines) ![beta](!/tags/beta.svg) | `claude.ai/code/routines`, `/schedule` | [Desktop Tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks) |
@@ -188,9 +188,9 @@ claude
   <img src="!/claude-jumping.svg" alt="section divider" width="60" height="50">
 </p>
 
-## 🤖 代理合集
+## 🤖 Agent 合集
 
-主要以精选子代理定义（`.claude/agents/*.md`）库著称的仓库。按 star 数降序排列。
+主要以精选子 Agent 定义（`.claude/agents/*.md`）库著称的仓库。按 star 数降序排列。
 
 | 名称 | ★ | <img src="!/tags/a.svg" height="14"> |
 |------|---|---|
@@ -207,7 +207,7 @@ claude
 
 🚫👶 = 不要当保姆
 
-[提示词](#tips-prompting) · [规划](#tips-planning) · [上下文](#tips-context) · [会话](#tips-session) · [CLAUDE.md + .claude/rules](#tips-claudemd) · [代理](#tips-agents) · [命令](#tips-commands) · [技能](#tips-skills) · [钩子](#tips-hooks) · [工作流](#tips-workflows) · [进阶工作流](#tips-workflows-advanced) · [Git / PR](#tips-git-pr) · [调试](#tips-debugging) · [工具](#tips-utilities) · [日常](#tips-daily) · [用量 / 限额](#tips-usage)
+[提示词](#tips-prompting) · [规划](#tips-planning) · [上下文](#tips-context) · [会话](#tips-session) · [CLAUDE.md + .claude/rules](#tips-claudemd) · [Agent](#tips-agents) · [命令](#tips-commands) · [技能](#tips-skills) · [钩子](#tips-hooks) · [工作流](#tips-workflows) · [进阶工作流](#tips-workflows-advanced) · [Git / PR](#tips-git-pr) · [调试](#tips-debugging) · [工具](#tips-utilities) · [日常](#tips-daily) · [用量 / 限额](#tips-usage)
 
 ![Community](!/tags/community.svg)
 
@@ -239,13 +239,13 @@ claude
 | 呆滞区大约在上下文使用 40% 时出现 — “你会到达一个结果开始变差的点”。新手：“尽量保持在 40% 以下，如果到了 60%，就该考虑收尾了”。老手：“激进地保持在 30% 以下” — 只有在简单任务上才推到 60%。切换任务时手动 [/compact](https://code.claude.com/docs/en/interactive-mode) 或 [/clear](https://code.claude.com/docs/en/cli-reference) 重置 | [![Dex](!/tags/community-dex.svg)](videos/claude-dex-mlops-community-24-mar-26.md) [![Video](!/tags/video.svg)](https://youtu.be/YwZR6tc7qYg?t=1541) |
 | 回退 > 纠正 — 双击 Esc 或 [/rewind](https://code.claude.com/docs/en/checkpointing) 回到失败尝试之前，带着你学到的东西重新提示，而不是让失败尝试和纠正污染上下文 🚫👶 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
 | 带提示的 [/compact](https://code.claude.com/docs/en/interactive-mode)（/compact 聚焦认证重构，丢弃测试调试）胜过让自动压缩触发 — 因上下文腐化而自动压缩时，模型正处于最不聪明的状态 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
-| 用子代理管理上下文 — 问自己“我还会再次需要这个工具输出，还是只要结论？”— 20 次文件读取 + 12 次 grep + 3 条死胡同留在子代理的上下文里，只返回最终报告 🚫👶 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
+| 用子 Agent 管理上下文 — 问自己“我还会再次需要这个工具输出，还是只要结论？”— 20 次文件读取 + 12 次 grep + 3 条死胡同留在子 Agent 的上下文里，只返回最终报告 🚫👶 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
 
 <a id="tips-session"></a>■ **会话管理（6）**
 
 | 技巧 | 来源 |
 |-----|--------|
-| 每一轮都是一个分叉点 — Claude 结束一轮后，根据你需要携带多少现有上下文，在继续、/rewind、/clear、/compact 或子代理之间选择 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
+| 每一轮都是一个分叉点 — Claude 结束一轮后，根据你需要携带多少现有上下文，在继续、/rewind、/clear、/compact 或子 Agent 之间选择 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
 | 新任务 = 新会话 — 相关任务（例如为你刚构建的东西写文档）可以复用上下文以提高效率，但真正的新任务值得一个全新会话 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
 | 回退前使用“从这里开始总结”，让 Claude 写一条交接消息 — 就像未来的自己给上一轮 Claude 留的便条 | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
 | /compact 与 /clear — compact 有损但对节奏友好（任务中途、细节模糊也可以）；/clear + 简要说明更费事，但你能精确控制保留什么（高风险下一步） | [![Thariq](!/tags/thariq.svg)](tips/claude-thariq-tips-16-apr-26.md) |
@@ -264,20 +264,20 @@ claude
 | 保持代码库整洁并完成迁移 — 部分迁移的框架会让模型困惑，可能选错模式 | [![Boris](!/tags/boris-cherny.svg)](https://youtu.be/julbw1JuAz0?t=1112) [![Video](!/tags/video.svg)](https://youtu.be/julbw1JuAz0?t=1112) |
 | 使用 [settings.json](best-practice/claude-settings.md) 来控制由运行框架强制执行的行为（署名、权限、模型）— 当 attribution.commit: "" 已是确定性的，就不要在 CLAUDE.md 里写“永远不要添加 Co-Authored-By” | [![davila7](!/tags/community-davila7.svg)](https://x.com/dani_avila7/status/2036182734310195550) |
 
-<a id="tips-agents"></a><img src="!/tags/a.svg" height="14"> **代理（4）**
+<a id="tips-agents"></a><img src="!/tags/a.svg" height="14"> **Agent（4）**
 
 | 技巧 | 来源 |
 |-----|--------|
-| 使用功能特定的[子代理](https://code.claude.com/docs/en/sub-agents)（额外上下文）并搭配[技能](https://code.claude.com/docs/en/skills)（渐进式披露），而不是通用的 QA、后端工程师 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2007179850139000872) |
-| 说“使用子代理”来为问题投入更多算力 — 卸载任务以保持主上下文干净专注 🚫👶 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2017742755737555434) |
-| 使用 [tmux 代理团队](https://code.claude.com/docs/en/agent-teams)和 [git worktrees](https://x.com/bcherny/status/2025007393290272904) 进行并行开发 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2025007393290272904) |
-| 使用[测试时计算](https://code.claude.com/docs/en/sub-agents) — 独立的上下文窗口能让结果更好；一个代理可能引入 bug，另一个（同一模型）能发现它们 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2031151689219321886) |
+| 使用功能特定的[子 Agent](https://code.claude.com/docs/en/sub-agents)（额外上下文）并搭配[技能](https://code.claude.com/docs/en/skills)（渐进式披露），而不是通用的 QA、后端工程师 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2007179850139000872) |
+| 说“使用子 Agent”来为问题投入更多算力 — 卸载任务以保持主上下文干净专注 🚫👶 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2017742755737555434) |
+| 使用 [tmux Agent 团队](https://code.claude.com/docs/en/agent-teams)和 [git worktrees](https://x.com/bcherny/status/2025007393290272904) 进行并行开发 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2025007393290272904) |
+| 使用[测试时计算](https://code.claude.com/docs/en/sub-agents) — 独立的上下文窗口能让结果更好；一个 Agent 可能引入 bug，另一个（同一模型）能发现它们 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2031151689219321886) |
 
 <a id="tips-commands"></a><img src="!/tags/c.svg" height="14"> **命令（3）**
 
 | 技巧 | 来源 |
 |-----|--------|
-| 用[命令](https://code.claude.com/docs/en/skills)来定义工作流，而不是[子代理](https://code.claude.com/docs/en/sub-agents) | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2007179847949500714) |
+| 用[命令](https://code.claude.com/docs/en/skills)来定义工作流，而不是[子 Agent](https://code.claude.com/docs/en/sub-agents) | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2007179847949500714) |
 | 对每天要做很多次的每个“内循环”工作流使用[斜杠命令](https://code.claude.com/docs/en/skills) — 节省重复提示，命令存放在 .claude/commands/ 并提交到 git | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2007179847949500714) |
 | 如果某件事每天做超过一次，把它变成[技能](https://code.claude.com/docs/en/skills)或[命令](https://code.claude.com/docs/en/skills) — 构建 /techdebt、context-dump 或 analytics 命令 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2017742748984742078) |
 
@@ -285,7 +285,7 @@ claude
 
 | 技巧 | 来源 |
 |-----|--------|
-| 使用 [context: fork](https://code.claude.com/docs/en/skills) 在隔离子代理中运行技能 — 主上下文只看到最终结果，看不到中间工具调用。agent 字段可设置子代理类型 | [![Lydia](!/tags/lydia.svg)](https://x.com/lydiahallie/status/2033603164398883042) |
+| 使用 [context: fork](https://code.claude.com/docs/en/skills) 在隔离子 Agent 中运行技能 — 主上下文只看到最终结果，看不到中间工具调用。Agent 字段可设置子 Agent 类型 | [![Lydia](!/tags/lydia.svg)](https://x.com/lydiahallie/status/2033603164398883042) |
 | 单体仓库使用[子文件夹中的技能](reports/claude-skills-for-larger-mono-repos.md) | [![Claude](!/tags/claude.svg)](https://code.claude.com/docs/en/skills) |
 | 技能是文件夹，不是文件 — 使用 references/、scripts/、examples/ 子目录实现[渐进式披露](https://code.claude.com/docs/en/skills) | [![Thariq](!/tags/thariq.svg)](https://x.com/trq212/status/2033949937936085378) |
 | 在每个技能中建立“坑点”（Gotchas）章节 — 这是信号最强的内容，随时间记录 Claude 的失败点 | [![Thariq](!/tags/thariq.svg)](https://x.com/trq212/status/2033949937936085378) |
@@ -336,7 +336,7 @@ claude
 | 始终对 PR 使用[压缩合并（squash merge）](tips/claude-boris-2-tips-25-mar-26.md) — 干净的线性历史，每个功能一个提交，方便 git revert 和 git bisect | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2038552880018538749) |
 | 频繁提交 — 尽量至少每小时提交一次，任务一完成就提交 | ![Shayan](!/tags/community-shayan.svg) |
 | 在同事的 PR 上标记 [@claude](https://github.com/apps/claude)，为反复出现的审查反馈自动生成 lint 规则 — 把自己从代码审查中自动化出来 🚫👶 | [![Boris](!/tags/boris-cherny.svg)](https://youtu.be/julbw1JuAz0?t=2715) [![Video](!/tags/video.svg)](https://youtu.be/julbw1JuAz0?t=2715) |
-| 使用 [/code-review](https://code.claude.com/docs/en/code-review)做多代理 PR 分析 — 在合并前发现 bug、安全漏洞和回归 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2031089411820228645) |
+| 使用 [/code-review](https://code.claude.com/docs/en/code-review)做多 Agent PR 分析 — 在合并前发现 bug、安全漏洞和回归 | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny/status/2031089411820228645) |
 
 <a id="tips-debugging"></a>■ **调试（6）**
 
@@ -347,7 +347,7 @@ claude
 | 总是让 Claude 把需要看日志的终端作为后台任务运行，以便更好地调试 | ![Shayan](!/tags/community-shayan.svg) |
 | [/doctor](https://code.claude.com/docs/en/cli-reference) 诊断安装、认证和配置问题 | ![Shayan](!/tags/community-shayan.svg) |
 | 使用[跨模型](development-workflows/cross-model-workflow/cross-model-workflow.md)做 QA — 例如用 [Codex](https://github.com/shanraisshan/codex-cli-best-practice) 审查计划和实现 | ![Shayan](!/tags/community-shayan.svg) |
-| 代理式搜索（glob + grep）胜过 RAG — Claude Code 尝试并放弃了向量数据库，因为代码会漂移失去同步，而且权限管理复杂 | [![Boris](!/tags/boris-cherny.svg)](https://youtu.be/julbw1JuAz0?t=3095) [![Video](!/tags/video.svg)](https://youtu.be/julbw1JuAz0?t=3095) |
+| Agent 式搜索（glob + grep）胜过 RAG — Claude Code 尝试并放弃了向量数据库，因为代码会漂移失去同步，而且权限管理复杂 | [![Boris](!/tags/boris-cherny.svg)](https://youtu.be/julbw1JuAz0?t=3095) [![Video](!/tags/video.svg)](https://youtu.be/julbw1JuAz0?t=3095) |
 
 <a id="tips-utilities"></a>■ **工具（5）**
 
@@ -385,7 +385,7 @@ claude
 | [代码审查与测试时计算（Boris）\| 26/3/10](tips/claude-boris-2-tips-10-mar-26.md) | [推文](https://x.com/bcherny/status/2031089411820228645) |
 | /loop — 安排最长 3 天的循环任务（Boris）\| 2026 年 3 月 7 日 | [推文](https://x.com/bcherny/status/2030193932404150413) |
 | AskUserQuestion + ASCII Markdown（Thariq）\| 2026 年 2 月 28 日 | [推文](https://x.com/trq212/status/2027543858289250472) |
-| 像代理一样看世界 — 构建 Claude Code 的经验（Thariq）\| 2026 年 2 月 28 日 | [文章](https://x.com/trq212/status/2027463795355095314) |
+| 像 Agent 一样看世界 — 构建 Claude Code 的经验（Thariq）\| 2026 年 2 月 28 日 | [文章](https://x.com/trq212/status/2027463795355095314) |
 | Git Worktrees — Boris 的 5 种使用方式 \| 2026 年 2 月 21 日 | [推文](https://x.com/bcherny/status/2025007393290272904) |
 | 构建 Claude Code 的经验：提示词缓存就是一切（Thariq）\| 2026 年 2 月 20 日 | [文章](https://x.com/trq212/status/2024574133011673516) |
 | [人们自定义 Claude 的 12 种方式（Boris）\| 26/2/12](tips/claude-boris-12-tips-12-feb-26.md) | [推文](https://x.com/bcherny/status/2021699851499798911) |
@@ -405,7 +405,7 @@ claude
 
 | 视频 / 播客 | 来源 | YouTube |
 |-----------------|--------|--------|
-| 从氛围编程到代理工程（Andrej）\| 2026 年 5 月 2 日 \| AI Engineer | [![Karpathy](!/tags/community-karpathy.svg)](https://x.com/karpathy) | [YouTube](https://www.youtube.com/watch?v=96jN2OCOfLs) |
+| 从氛围编程到 Agent 工程（Andrej）\| 2026 年 5 月 2 日 \| AI Engineer | [![Karpathy](!/tags/community-karpathy.svg)](https://x.com/karpathy) | [YouTube](https://www.youtube.com/watch?v=96jN2OCOfLs) |
 | 完整演示：AI 编程工作流（Matt）\| 2026 年 4 月 24 日 \| Matt Pocock | [![Matt](!/tags/community-matt.svg)](https://x.com/mattpocockuk) | [YouTube](https://youtu.be/-QFHIoCo-Ko) |
 | 我们对研究-规划-实现的所有误解（Dex）\| 2026 年 3 月 24 日 \| MLOps Community | [![Dex](!/tags/community-dex.svg)](https://x.com/daborhyde) | [YouTube](https://youtu.be/YwZR6tc7qYg) |
 | 与 Boris Cherny 一起构建 Claude Code（Boris）\| 2026 年 3 月 4 日 \| The Pragmatic Engineer | [![Boris](!/tags/boris-cherny.svg)](https://x.com/bcherny) | [YouTube](https://youtu.be/julbw1JuAz0) |
@@ -464,12 +464,12 @@ claude
 3. 应该多久更新一次 CLAUDE.md，如何判断它已经过时？
 4. 为什么 Claude 仍然会忽略 CLAUDE.md 中的指令 — 即使全大写写着 MUST？（[reddit](https://reddit.com/r/ClaudeCode/comments/1qn9pb9/claudemd_says_must_use_agent_claude_ignores_it_80/)）
 
-**代理、技能与工作流（6）**
+**Agent、技能与工作流（6）**
 
-1. 什么时候应该用命令 vs 代理 vs 技能 — 什么时候原生 Claude Code 更好？
-2. 随着模型的改进，应该多久更新一次你的代理、命令和工作流？
-3. 应该用通用子代理，还是功能特定/角色特定的代理？给子代理详细的人设能提升质量吗？一个“完美的”研究/视觉子代理人设提示词长什么样？
-4. 应该依赖 Claude Code 内置的计划模式 — 还是构建你自己的规划命令/代理来强制执行团队工作流？
+1. 什么时候应该用命令 vs Agent vs 技能 — 什么时候原生 Claude Code 更好？
+2. 随着模型的改进，应该多久更新一次你的 Agent、命令和工作流？
+3. 应该用通用子 Agent，还是功能特定/角色特定的 Agent？给子 Agent 详细的人设能提升质量吗？一个“完美的”研究/视觉子 Agent 人设提示词长什么样？
+4. 应该依赖 Claude Code 内置的计划模式 — 还是构建你自己的规划命令或 Agent 来强制执行团队工作流？
 5. 如果你有一个个人技能（例如按你的编码风格实现 /implement），如何在不冲突的情况下纳入社区技能（例如 /simplify）— 当它们意见不一致时听谁的？
 6. 我们到了吗？能否把现有代码库转换成规格，删掉代码，让 AI 仅凭这些规格重新生成完全相同的代码？
 
@@ -514,9 +514,9 @@ claude
 按照以下步骤充分利用本仓库：
 
 1. **把本仓库当作课程来读，而不是当作工作流或技能。** 它首先是参考资料，你稍后才会实际运行。
-2. **不要把 Claude 当作聊天机器人。** 学习这些原语 — 代理、命令、技能、钩子 — 并把它们组装成你自己的 workflow。
+2. **不要把 Claude 当作聊天机器人。** 学习这些原语 — Agent、命令、技能、钩子 — 并把它们组装成你自己的 workflow。
 3. **运行 [`/weather-orchestrator`](orchestration-workflow/orchestration-workflow.md)**，查看完整的 command → agent → skill 流程。把它当作任何开发工作流（从规划到交付）的模板。
-4. **工作时留意自定义钩子音效。** 它们的实现位于专门的 [Claude Code Hooks 仓库](https://github.com/shanraisshan/claude-code-hooks)；其他模式（如[代理团队](implementation/claude-agent-teams-implementation.md)）则随本仓库的 `implementation/` 目录提供。
+4. **工作时留意自定义钩子音效。** 它们的实现位于专门的 [Claude Code Hooks 仓库](https://github.com/shanraisshan/claude-code-hooks)；其他模式（如[Agent 团队](implementation/claude-agent-teams-implementation.md)）则随本仓库的 `implementation/` 目录提供。
 5. **从 [🔥 热门](#-hot) 子表学习高级主题及其实现** — 例如 [Ralph Wiggum 自演化循环](https://github.com/shanraisshan/ralph-wiggum-self-evolving-loop) 是一个完整可克隆的仓库，可端到端查看其中一种模式。
 6. **在你自己的项目中让 Claude 参考[技巧与窍门](#-tips-and-tricks-83)章节**，请它提出修改建议 — 尤其是如何重构你的 `CLAUDE.md`。每条技巧都来自 Claude 团队或社区。
 7. **订阅[订阅章节](#-subscribe)中的 Reddit 和 YouTube 频道**，跟上社区动态。
@@ -580,10 +580,10 @@ claude
 > |---|----------|-------------|
 > | 1 | /workflows:development-workflows | 并行研究全部 10 个工作流仓库，更新 DEVELOPMENT WORKFLOWS 表格和跨工作流分析报告 |
 > | 2 | /workflows:skill-collections | 并行研究全部 5 个技能合集仓库，更新 SKILL COLLECTIONS 表格 |
-> | 3 | /workflows:agent-collections | 并行研究全部代理合集仓库，更新 AGENT COLLECTIONS 表格 |
+> | 3 | /workflows:agent-collections | 并行研究全部 Agent 合集仓库，更新 AGENT COLLECTIONS 表格 |
 > | 4 | /workflows:best-practice:workflow-concepts | 用最新的 Claude Code 功能和概念更新 README 的 CONCEPTS 章节 |
 > | 5 | /workflows:best-practice:workflow-claude-settings | 追踪 Claude Code 设置报告的变更并找出需要更新的内容 |
-> | 6 | /workflows:best-practice:workflow-claude-subagents | 追踪 Claude Code 子代理报告的变更并找出需要更新的内容 |
+> | 6 | /workflows:best-practice:workflow-claude-subagents | 追踪 Claude Code 子 Agent 报告的变更并找出需要更新的内容 |
 > | 7 | /workflows:best-practice:workflow-claude-commands | 追踪 Claude Code 命令报告的变更并找出需要更新的内容 |
 > | 8 | /workflows:best-practice:workflow-claude-skills | 追踪 Claude Code 技能报告的变更并找出需要更新的内容 |
 
