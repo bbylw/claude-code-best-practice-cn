@@ -302,6 +302,66 @@ tailwind.config = {
       <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span><span class="tag tag-impl">已实现</span></div>
     </a>
 
+    <a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener" class="concept-card glow-border rounded-xl p-5 card-hover block bg-white/[0.02] anim-ready">
+      <div class="flex items-start gap-3 mb-3">
+        <div class="icon-box bg-orange-500/10 text-glow-orange">🔀</div>
+        <div>
+          <h3 class="font-display font-semibold text-white text-base">工作流 Workflows</h3>
+          <p class="text-[13px] text-gray-600 font-mono mt-0.5">.claude/commands/weather-orchestrator.md</p>
+        </div>
+      </div>
+      <p class="text-[15px] text-gray-400 leading-relaxed">把命令、代理与技能串联成端到端流程</p>
+      <div class="mt-3.5 flex gap-2"><span class="tag tag-orch">编排工作流</span></div>
+    </a>
+
+    <a href="https://code.claude.com/docs/en/statusline" target="_blank" rel="noopener" class="concept-card glow-border rounded-xl p-5 card-hover block bg-white/[0.02] anim-ready">
+      <div class="flex items-start gap-3 mb-3">
+        <div class="icon-box bg-cyan-500/10 text-glow-cyan">📟</div>
+        <div>
+          <h3 class="font-display font-semibold text-white text-base">状态栏 Status Line</h3>
+          <p class="text-[13px] text-gray-600 font-mono mt-0.5">.claude/settings.json</p>
+        </div>
+      </div>
+      <p class="text-[15px] text-gray-400 leading-relaxed">自定义状态栏，显示上下文用量、模型与会话信息</p>
+      <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span><span class="tag tag-impl">已实现</span></div>
+    </a>
+
+    <a href="https://code.claude.com/docs/en/sessions" target="_blank" rel="noopener" class="concept-card glow-border rounded-xl p-5 card-hover block bg-white/[0.02] anim-ready">
+      <div class="flex items-start gap-3 mb-3">
+        <div class="icon-box bg-purple-500/10 text-accent">🗂</div>
+        <div>
+          <h3 class="font-display font-semibold text-white text-base">会话 Sessions</h3>
+          <p class="text-[13px] text-gray-600 font-mono mt-0.5">--resume · --continue · /resume · /branch</p>
+        </div>
+      </div>
+      <p class="text-[15px] text-gray-400 leading-relaxed">恢复、继续与分支会话</p>
+      <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span></div>
+    </a>
+
+    <a href="https://code.claude.com/docs/en/context-window" target="_blank" rel="noopener" class="concept-card glow-border rounded-xl p-5 card-hover block bg-white/[0.02] anim-ready">
+      <div class="flex items-start gap-3 mb-3">
+        <div class="icon-box bg-green-500/10 text-glow-green">🧭</div>
+        <div>
+          <h3 class="font-display font-semibold text-white text-base">上下文窗口 Context Window</h3>
+          <p class="text-[13px] text-gray-600 font-mono mt-0.5">/compact · /clear · /context</p>
+        </div>
+      </div>
+      <p class="text-[15px] text-gray-400 leading-relaxed">查看与管理上下文用量</p>
+      <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span></div>
+    </a>
+
+    <a href="https://code.claude.com/docs/en/cli-reference" target="_blank" rel="noopener" class="concept-card glow-border rounded-xl p-5 card-hover block bg-white/[0.02] anim-ready">
+      <div class="flex items-start gap-3 mb-3">
+        <div class="icon-box bg-gray-500/10 text-gray-400">⌨️</div>
+        <div>
+          <h3 class="font-display font-semibold text-white text-base">CLI 启动参数</h3>
+          <p class="text-[13px] text-gray-600 font-mono mt-0.5">claude [flags]</p>
+        </div>
+      </div>
+      <p class="text-[15px] text-gray-400 leading-relaxed">启动参数、子命令与环境变量</p>
+      <div class="mt-3.5 flex gap-2"><span class="tag tag-best">最佳实践</span></div>
+    </a>
+
   </div>
 
   <!-- Hot -->
@@ -314,17 +374,57 @@ tailwind.config = {
       <h4 class="font-display font-semibold text-white text-base mt-1">代理团队</h4>
       <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多个代理并行工作<br>共享任务协调</p>
     </a>
-    <a href="https://x.com/trq212/status/2028628570692890800" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+    <a href="https://code.claude.com/docs/en/permission-modes#eliminate-permission-prompts-with-auto-mode" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
-      <h4 class="font-display font-semibold text-white text-base mt-1">语音模式</h4>
-      <p class="text-[13px] text-gray-500 mt-1.5">语音提示<br><code class="text-glow-cyan/70 text-[10px]">/voice</code> 激活</p>
+      <h4 class="font-display font-semibold text-white text-base mt-1">自动模式</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">分类器自动批准<br>安全命令</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/code-review" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">代码审查</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">多代理 PR 分析<br>合并前发现问题</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/ultrareview" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">Ultrareview</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">深度审查<br><code class="text-glow-cyan/70 text-[10px]">/code-review ultra</code></p>
+    </a>
+    <a href="https://code.claude.com/docs/en/scheduled-tasks" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">定时任务</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">本地 /loop<br>云端 /schedule</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/goal" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">目标 Goal</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">设定完成条件<br><code class="text-glow-cyan/70 text-[10px]">/goal</code></p>
+    </a>
+    <a href="https://code.claude.com/docs/en/workflows" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">动态工作流</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">/workflows 编排<br>ultracode 关键词</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/agent-view" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">代理视图</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">claude agents<br>管理后台代理</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/cross-session-messaging" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">跨会话消息</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">SendMessage<br>代理之间协作</p>
+    </a>
+    <a href="https://code.claude.com/docs/en/voice-dictation" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+      <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
+      <h4 class="font-display font-semibold text-white text-base mt-1">语音听写</h4>
+      <p class="text-[13px] text-gray-500 mt-1.5">语音提示<br><code class="text-glow-cyan/70 text-[10px]">/voice</code></p>
     </a>
     <a href="https://code.claude.com/docs/en/remote-control" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
       <h4 class="font-display font-semibold text-white text-base mt-1">远程控制</h4>
       <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">从任何设备<br>继续本地会话</p>
     </a>
-    <a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
+    <a href="https://code.claude.com/docs/en/worktrees" target="_blank" rel="noopener" class="glow-border rounded-xl p-4 card-hover block bg-white/[0.02] text-center anim-ready">
       <span class="tag tag-hot mb-2.5 mx-auto">HOT</span>
       <h4 class="font-display font-semibold text-white text-base mt-1">Git Worktrees</h4>
       <p class="text-[13px] text-gray-500 mt-1.5 leading-relaxed">隔离分支<br>独立工作副本</p>
@@ -386,28 +486,72 @@ tailwind.config = {
       <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">RPI 工作流</span>
       <span class="tag tag-impl">已实现</span>
     </a>
-    <a href="https://x.com/bcherny/status/2017742741636321619" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Boris 2026年2月工作流</span>
-      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-    </a>
-    <a href="https://www.youtube.com/watch?v=eAtvoGlpeRU" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Ralph 插件与沙箱</span>
-      <span class="tag tag-impl">已实现</span>
-    </a>
-    <a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/ace-fca.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Human Layer RPI - 研究规划实现</span>
-      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-    </a>
-    <a href="https://github.com/github/spec-kit" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Github Speckit</span>
-      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-    </a>
-    <a href="https://github.com/glittercowboy/get-shit-done" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">GSD - 搞定它</span>
+    <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Matt Pocock Skills</span>
       <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
     </a>
     <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Superpower</span>
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Superpowers</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/affaan-m/everything-claude-code" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Everything Claude Code</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/github/spec-kit" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Spec Kit</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/garrytan/gstack" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">gstack</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">agent-skills</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/Fission-AI/OpenSpec" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">OpenSpec</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/gsd-build/get-shit-done" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Get Shit Done</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/bmad-code-org/BMAD-METHOD" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">BMAD-METHOD</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/Yeachan-Heo/oh-my-claudecode" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">oh-my-claudecode</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/EveryInc/compound-engineering-plugin" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Compound Engineering</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/humanlayer/humanlayer" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">HumanLayer</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/shanraisshan/ralph-wiggum-self-evolving-loop" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Ralph Wiggum 循环</span>
+      <span class="tag tag-impl">已实现</span>
+    </a>
+    <a href="https://x.com/karpathy/status/2015883857489522876" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Andrej Karpathy 工作流</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://youtu.be/8lF7HmQ_RgY?t=2582" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Peter Steinberger 工作流</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/tree/main/tips" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Boris Cherny 工作流（13/10/12/2/15/6 条技巧）</span>
+      <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/tree/main/tips" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Thariq 工作流（技能 / 会话管理）</span>
       <svg class="w-3.5 h-3.5 text-gray-700 group-hover:text-gray-500 transition-colors flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 17L17 7M17 7H7M17 7v10"/></svg>
     </a>
   </div>
@@ -427,15 +571,15 @@ tailwind.config = {
       </h3>
       <ul class="space-y-3 text-[15px] text-gray-400 leading-relaxed">
         <li class="tip-bullet"><a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">CLAUDE.md</a> 每个文件应控制在 <strong class="text-gray-200">200 行</strong>以内</li>
-        <li class="tip-bullet">在单体仓库中使用<a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/best-practice/claude-memory.md" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">多个 CLAUDE.md</a> — 祖先 + 后代加载</li>
-        <li class="tip-bullet">使用 <a href="https://code.claude.com/docs/en/memory#organize-rules-with-clauderules" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">.claude/rules/</a> 拆分大型指令</li>
-        <li class="tip-bullet">使用<a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">命令</a>来定义工作流，而非子代理</li>
-        <li class="tip-bullet">创建<strong class="text-gray-200">功能特定</strong>的子代理搭配技能（渐进式披露），而非通用 QA、后端工程师</li>
-        <li class="tip-bullet">避免代理呆滞区，在上下文使用到 <strong class="text-gray-200">50%</strong> 时手动执行 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/compact</code></li>
+        <li class="tip-bullet">上下文腐化大约在 <strong class="text-gray-200">300-400k token</strong> 时开始；呆滞区约在 <strong class="text-gray-200">40%</strong>，新手保持 40% 以下，老手激进保持在 30% 以下</li>
+        <li class="tip-bullet"><strong class="text-gray-200">回退 &gt; 纠正</strong> — 双击 Esc 或 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/rewind</code> 回到失败之前，带着经验重新提示</li>
+        <li class="tip-bullet">带提示的 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/compact</code>（如“聚焦认证重构，丢弃测试调试”）优于自动压缩</li>
+        <li class="tip-bullet">用<strong class="text-gray-200">子代理管理上下文</strong> — 20 次文件读取和 12 次 grep 留在子上下文，只返回最终报告</li>
+        <li class="tip-bullet">新任务 = 新会话；任务中途用 /compact，高风险下一步用 /clear + 简要说明</li>
         <li class="tip-bullet">始终以<a href="https://code.claude.com/docs/en/common-workflows" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">计划模式</a>开始</li>
-        <li class="tip-bullet">对于较小的任务，<strong class="text-gray-200">原生 Claude Code</strong> 比任何工作流都更好</li>
+        <li class="tip-bullet">用<a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">命令</a>定义工作流，并创建<strong class="text-gray-200">功能特定</strong>的子代理搭配技能（渐进式披露）</li>
+        <li class="tip-bullet">用 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/model</code> 选择模型，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/context</code> 查看用量，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/usage</code> 检查限额，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/config</code> 配置设置</li>
         <li class="tip-bullet">在提示词中使用 <code class="text-glow-orange/80 text-sm bg-orange-500/5 px-1 py-0.5 rounded">ultrathink</code> 关键词以获得高强度推理</li>
-        <li class="tip-bullet">使用 <code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/model</code> 选择模型，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/context</code> 查看上下文用量，<code class="text-glow-cyan/80 text-sm bg-cyan-500/5 px-1 py-0.5 rounded">/usage</code> 设置限额</li>
       </ul>
     </div>
 
@@ -454,10 +598,13 @@ tailwind.config = {
 
       <div class="glow-border rounded-2xl p-5 bg-white/[0.02]">
         <h3 class="font-display font-semibold text-glow-orange text-base mb-4 flex items-center gap-2">
-          <span class="w-2 h-2 rounded-full bg-glow-orange/60"></span> 每小时
+          <span class="w-2 h-2 rounded-full bg-glow-orange/60"></span> Git / PR
         </h3>
         <ul class="space-y-2.5 text-[15px] text-gray-400">
-          <li class="tip-bullet"><strong class="text-gray-200">频繁提交</strong>，任务完成后立即提交</li>
+          <li class="tip-bullet">保持 PR <strong class="text-gray-200">小而专注</strong> — p50 为 118 行，每个 PR 一个功能</li>
+          <li class="tip-bullet">始终<strong class="text-gray-200">压缩合并</strong> PR — 线性历史，便于 revert 和 bisect</li>
+          <li class="tip-bullet"><strong class="text-gray-200">频繁提交</strong>，至少每小时一次，任务完成后立即提交</li>
+          <li class="tip-bullet">在同事 PR 上 <a href="https://github.com/apps/claude" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">@claude</a> 自动生成 lint 规则</li>
         </ul>
       </div>
 
@@ -471,6 +618,7 @@ tailwind.config = {
           <li class="tip-bullet"><code class="text-glow-cyan/80 text-[13px] bg-cyan-500/5 px-1 py-0.5 rounded">/permissions</code> 通配符</li>
           <li class="tip-bullet"><code class="text-glow-cyan/80 text-[13px] bg-cyan-500/5 px-1 py-0.5 rounded">/sandbox</code> 隔离</li>
           <li class="tip-bullet"><a href="https://github.com/shanraisshan/claude-code-status-line" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">状态栏</a>上下文感知</li>
+          <li class="tip-bullet"><a href="https://github.com/shanraisshan/claude-code-hooks" target="_blank" rel="noopener" class="text-glow-cyan hover:underline">claude-code-hooks</a> 反馈音效</li>
         </ul>
       </div>
     </div>
@@ -495,29 +643,53 @@ tailwind.config = {
     <span class="text-base">💡</span> Boris Cherny + 团队分享
   </h3>
   <div class="space-y-2">
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-6-tips-16-apr-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">更好使用 Opus 4.7 的 6 条技巧（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/04</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-thariq-tips-16-apr-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">会话管理与 1M 上下文（Thariq）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/04</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-15-tips-30-mar-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">15 个隐藏且未被充分利用的功能（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/03</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-2-tips-25-mar-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">压缩合并与 PR 规模分布（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/03</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-thariq-tips-17-mar-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">构建 Claude Code 的经验：技能（Thariq）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/03</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-2-tips-10-mar-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">代码审查与测试时计算（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/03</span>
+    </a>
+    <a href="https://x.com/trq212/status/2027463795355095314" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">像代理一样看世界 — 构建 Claude Code 的经验（Thariq）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-12-tips-12-feb-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">人们自定义 Claude 的 12 种方式（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-10-tips-01-feb-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Claude Code 团队的 10 条技巧（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-13-tips-03-jan-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">来自极其朴素配置的 13 条技巧（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/01</span>
+    </a>
     <a href="https://x.com/trq212/status/2005315275026260309" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
       <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">让 Claude 使用 AskUserQuestion 工具采访你（Thariq）</span>
       <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2025/12</span>
     </a>
-    <a href="https://x.com/bcherny/status/2007179832300581177" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Boris 设置 — 5 个技巧</span>
-      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/01</span>
-    </a>
-    <a href="https://x.com/bcherny/status/2017742741636321619" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Claude Code 团队自己的 10 个技巧</span>
-      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
-    </a>
-    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/tips/claude-boris-tips-feb-26.md" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">人们自定义 Claude 的 12 种方式</span>
-      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
-    </a>
-    <a href="https://x.com/bcherny/status/2025007393290272904" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">Git Worktrees — Boris 的 5 种使用方式</span>
-      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
-    </a>
-    <a href="https://x.com/trq212/status/2027463795355095314" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
-      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">像代理一样思考 — 构建 Claude Code 的经验（Thariq）</span>
-      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2026/02</span>
+    <a href="https://x.com/bcherny/status/2004711722926616680" target="_blank" rel="noopener" class="glow-border rounded-lg px-4 py-3 card-hover flex items-center justify-between bg-white/[0.02] group">
+      <span class="text-[15px] text-gray-400 group-hover:text-gray-200 transition-colors">计划模式、验证方式与 /code-review（Boris）</span>
+      <span class="text-[13px] text-gray-700 hidden sm:block flex-shrink-0 ml-4">2025/12</span>
     </a>
   </div>
 </section>
@@ -530,8 +702,18 @@ tailwind.config = {
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
     <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
       <div>
-        <h4 class="font-display font-semibold text-white text-base">语音模式</h4>
-        <p class="text-[13px] text-gray-600 mt-1">Voice Mode</p>
+        <h4 class="font-display font-semibold text-white text-base">代码审查</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Code Review</p>
+      </div>
+      <div class="text-right">
+        <p class="text-[13px] text-gray-500">替代 →</p>
+        <p class="text-[13px] text-gray-600 line-through">Greptile · CodeRabbit</p>
+      </div>
+    </div>
+    <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
+      <div>
+        <h4 class="font-display font-semibold text-white text-base">语音听写</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Voice Dictation</p>
       </div>
       <div class="text-right">
         <p class="text-[13px] text-gray-500">替代 →</p>
@@ -550,12 +732,32 @@ tailwind.config = {
     </div>
     <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
       <div>
+        <h4 class="font-display font-semibold text-white text-base">Claude in Chrome</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Browser Automation</p>
+      </div>
+      <div class="text-right">
+        <p class="text-[13px] text-gray-500">替代 →</p>
+        <p class="text-[13px] text-gray-600 line-through">Playwright MCP · DevTools MCP</p>
+      </div>
+    </div>
+    <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
+      <div>
+        <h4 class="font-display font-semibold text-white text-base">计算机使用</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Computer Use</p>
+      </div>
+      <div class="text-right">
+        <p class="text-[13px] text-gray-500">替代 →</p>
+        <p class="text-[13px] text-gray-600 line-through">OpenAI CUA</p>
+      </div>
+    </div>
+    <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
+      <div>
         <h4 class="font-display font-semibold text-white text-base">协作</h4>
         <p class="text-[13px] text-gray-600 mt-1">Cowork</p>
       </div>
       <div class="text-right">
         <p class="text-[13px] text-gray-500">替代 →</p>
-        <p class="text-[13px] text-gray-600 line-through">Operator · AgentShadow</p>
+        <p class="text-[13px] text-gray-600 line-through">ChatGPT Agent · Perplexity</p>
       </div>
     </div>
     <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
@@ -576,6 +778,26 @@ tailwind.config = {
       <div class="text-right">
         <p class="text-[13px] text-gray-500">替代 →</p>
         <p class="text-[13px] text-gray-600 line-through">Agent OS</p>
+      </div>
+    </div>
+    <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
+      <div>
+        <h4 class="font-display font-semibold text-white text-base">设计</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Design</p>
+      </div>
+      <div class="text-right">
+        <p class="text-[13px] text-gray-500">替代 →</p>
+        <p class="text-[13px] text-gray-600 line-through">Figma · Framer · Sketch</p>
+      </div>
+    </div>
+    <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
+      <div>
+        <h4 class="font-display font-semibold text-white text-base">Agent SDK</h4>
+        <p class="text-[13px] text-gray-600 mt-1">Agent SDK</p>
+      </div>
+      <div class="text-right">
+        <p class="text-[13px] text-gray-500">替代 →</p>
+        <p class="text-[13px] text-gray-600 line-through">LangChain · CrewAI</p>
       </div>
     </div>
     <div class="glow-border rounded-xl p-5 bg-white/[0.02] flex items-center justify-between">
@@ -618,6 +840,9 @@ tailwind.config = {
         <li>什么时候用命令 vs 代理 vs 技能 — 什么时候原生 Claude Code 就够了？</li>
         <li>随着模型改进，应该多久更新一次代理、命令和工作流？</li>
         <li>给子代理详细人设能提升质量吗？"完美的"研究/QA 子代理提示词长什么样？</li>
+        <li>应该依赖内置计划模式，还是自建规划命令/代理来强制执行团队工作流？</li>
+        <li>个人技能与社区技能冲突时如何共存，谁优先？</li>
+        <li>能否把现有代码库转成规格，删掉代码后由 AI 仅凭规格重新生成？</li>
       </ol>
     </div>
 
@@ -668,6 +893,22 @@ tailwind.config = {
       <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">用量、速率限制与额外用量</h4>
       <p class="text-sm text-gray-600 leading-relaxed">用量命令、速率限制和按用量付费溢出计费</p>
     </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-agent-command-skill.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">代理 vs 命令 vs 技能</h4>
+      <p class="text-sm text-gray-600 leading-relaxed">三种原语的调用模式与适用场景</p>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/llm-day-to-day-degradation.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">LLM 日常退化</h4>
+      <p class="text-sm text-gray-600 leading-relaxed">模型能力随时间波动的观察</p>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/why-harness-is-important.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">为什么 Harness 很重要</h4>
+      <p class="text-sm text-gray-600 leading-relaxed">运行框架对模型结果的影响</p>
+    </a>
+    <a href="https://github.com/shanraisshan/claude-code-best-practice/blob/main/reports/claude-spinner-verbs-and-tips.md" target="_blank" rel="noopener" class="glow-border rounded-xl px-5 py-4 card-hover flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-6 bg-white/[0.02] group">
+      <h4 class="font-display font-semibold text-gray-300 group-hover:text-white text-base whitespace-nowrap transition-colors">加载动画动词与技巧</h4>
+      <p class="text-sm text-gray-600 leading-relaxed">从 Claude Code CLI 二进制提取的技巧</p>
+    </a>
   </div>
 </section>
 
@@ -676,7 +917,7 @@ tailwind.config = {
   <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-600">
     <p>基于 <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener" class="text-gray-500 hover:text-white transition-colors">shanraisshan/claude-code-best-practice</a> 翻译</p>
     <div class="flex items-center gap-5">
-      <span>最后更新：2026年3月5日</span>
+      <span>最后更新：2026年12月8日</span>
       <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener" class="text-gray-600 hover:text-white transition-colors" aria-label="GitHub">
         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
       </a>
