@@ -1240,6 +1240,7 @@ strong { color: var(--ink); font-weight: 700; }
   transition: transform .18s ease, color .18s ease;
 }
 .report:hover .report__arrow { color: var(--accent); transform: translate(2px, -2px); }
+.report__arrow svg { display: block; margin-left: auto; }
 
 /* ----- 14. Cross-model ---------------------------------------------------- */
 .mech {
