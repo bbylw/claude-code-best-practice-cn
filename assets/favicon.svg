@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Claude Code 最佳实践">
+  <rect width="64" height="64" rx="7" fill="#161a17"/>
+  <path d="M11 15v34M53 15v34" stroke="#e7e5da" stroke-width="3" stroke-linecap="square"/>
+  <text x="32" y="40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#e7e5da">CC</text>
+  <circle cx="32" cy="50" r="2.5" fill="#e07a4f"/>
+</svg>
